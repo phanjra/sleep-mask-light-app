@@ -20,6 +20,15 @@
           "sha256": "dd013a16ed605140eb0e5b4f2dab35db36281d22371f56bf3d6a029835bdf980"
         }
       ]
+    },
+    {
+      "channel": "esp32s3_ble_rgb",
+      "hwRev": "supermini-rgb-proto",
+      "version": "0.4.1",
+      "minVersion": "0.3.0",
+      "file": "sleepmask-esp32s3_ble_rgb-0.4.1.bin",
+      "size": 626576,
+      "sha256": "22c245e4214bf9beff533dc56d3f654ec0864a5c0227cfbd4dae447c27d271d7"
     }
   ]
 }
