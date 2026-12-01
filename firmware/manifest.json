@@ -24,11 +24,22 @@
     {
       "channel": "esp32s3_ble_rgb",
       "hwRev": "supermini-rgb-proto",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "minVersion": "0.3.0",
-      "file": "sleepmask-esp32s3_ble_rgb-0.4.1.bin",
-      "size": 626576,
-      "sha256": "22c245e4214bf9beff533dc56d3f654ec0864a5c0227cfbd4dae447c27d271d7"
+      "file": "sleepmask-esp32s3_ble_rgb-0.4.2.bin",
+      "size": 626656,
+      "sha256": "35e326aca92a2c58a665bca4bec329c00318f505d68e62d29cd00cbc232b11e1",
+      "patches": [
+        {
+          "fromVersion": "0.4.1",
+          "fromSha256": "22c245e4214bf9beff533dc56d3f654ec0864a5c0227cfbd4dae447c27d271d7",
+          "fromSize": 626576,
+          "file": "sleepmask-esp32s3_ble_rgb-0.4.1-to-0.4.2.patch.z",
+          "size": 15269,
+          "patchSize": 626745,
+          "sha256": "9b15517b8e465947d29d3e0f9b56162fd884b31f9087c41e4f78bec041b75169"
+        }
+      ]
     }
   ]
 }
